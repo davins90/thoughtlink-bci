@@ -1,0 +1,17 @@
+FROM python:3.11-slim
+
+# System dependencies for MNE and scientific computing
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    git \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY packages/requirements_jupyter.txt .
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu && \
+    pip install --no-cache-dir -r requirements_jupyter.txt
+
+WORKDIR /src
+
+LABEL maintainer="Daniele D'Avino"
+LABEL description="ThoughtLink - Jupyter environment for EEG/BCI development"

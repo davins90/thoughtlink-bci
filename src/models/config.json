@@ -1,0 +1,25 @@
+{
+  "labels": [
+    "Right Fist",
+    "Left Fist",
+    "Both Fists",
+    "Tongue Tapping",
+    "Relax"
+  ],
+  "action_names": [
+    "MOVE_RIGHT",
+    "MOVE_LEFT",
+    "MOVE_FORWARD",
+    "STOP",
+    "NO_ACTION"
+  ],
+  "n_mc_samples": 50,
+  "mc_dropout_rate": 0.3,
+  "results": {
+    "rf_accuracy": 0.25333333333333335,
+    "binary_movement_accuracy": 0.8,
+    "binary_lr_accuracy": 0.5777777777777777,
+    "mc_dropout_accuracy": 0.2,
+    "decision_theory_accuracy": 0.2
+  }
+}

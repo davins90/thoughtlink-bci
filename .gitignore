@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Data (download separately)
+src/data/raw/*.npz
+src/data/raw/data/
+
+# Models (generated during training)
+src/models/*.pt
+src/models/*.joblib
+src/models/*.npy
+src/models/bayesian_lr/
+
+# Environment
+.env
+*.log

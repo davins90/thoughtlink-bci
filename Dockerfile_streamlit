@@ -1,0 +1,14 @@
+FROM python:3.11-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY packages/requirements_streamlit.txt .
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu && \
+    pip install --no-cache-dir -r requirements_streamlit.txt
+
+WORKDIR /src
+
+LABEL maintainer="Daniele D'Avino"
+LABEL description="ThoughtLink - Streamlit dashboard for BCI demo"

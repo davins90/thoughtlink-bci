@@ -1,0 +1,62 @@
+{
+  "1a3cd681": {
+    "accuracy": 0.6086956521739131,
+    "mean_confidence": 0.6001449275362319,
+    "n_samples": 23,
+    "per_class_recall": {
+      "Hand": 0.9285714285714286,
+      "Tongue": 0.0,
+      "Relax": 0.25
+    }
+  },
+  "2a456f03": {
+    "accuracy": 0.47058823529411764,
+    "mean_confidence": 0.5782352941176472,
+    "n_samples": 34,
+    "per_class_recall": {
+      "Hand": 0.8,
+      "Tongue": 0.0,
+      "Relax": 0.0
+    }
+  },
+  "37dfbd76": {
+    "accuracy": 0.8222222222222222,
+    "mean_confidence": 0.7287407407407408,
+    "n_samples": 45,
+    "per_class_recall": {
+      "Hand": 0.9629629629629629,
+      "Tongue": 0.2222222222222222,
+      "Relax": 1.0
+    }
+  },
+  "4c2ea012": {
+    "accuracy": 0.7555555555555555,
+    "mean_confidence": 0.6757037037037036,
+    "n_samples": 45,
+    "per_class_recall": {
+      "Hand": 0.8888888888888888,
+      "Tongue": 0.8888888888888888,
+      "Relax": 0.2222222222222222
+    }
+  },
+  "a5136953": {
+    "accuracy": 0.8235294117647058,
+    "mean_confidence": 0.6940196078431372,
+    "n_samples": 34,
+    "per_class_recall": {
+      "Hand": 0.95,
+      "Tongue": 0.8571428571428571,
+      "Relax": 0.42857142857142855
+    }
+  },
+  "d696086d": {
+    "accuracy": 0.5777777777777777,
+    "mean_confidence": 0.6161481481481481,
+    "n_samples": 45,
+    "per_class_recall": {
+      "Hand": 0.8888888888888888,
+      "Tongue": 0.2222222222222222,
+      "Relax": 0.0
+    }
+  }
+}

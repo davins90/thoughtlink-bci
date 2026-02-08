@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  jupyter:
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile_jupyter
+    container_name: thoughtlink_jupyter
+    working_dir: '/src'
+    tty: true
+    volumes:
+      - ./src:/src
+      - ./src/notebooks:/src/notebooks
+      - ./src/modules:/src/modules
+      - ./src/models:/src/models
+      - ./src/data:/src/data
+    ports:
+      - '8888:8888'
+    command: jupyter-lab --ip 0.0.0.0 --port=8888 --allow-root --no-browser --NotebookApp.token=''
+
+  streamlit:
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile_streamlit
+    container_name: thoughtlink_streamlit
+    working_dir: '/src'
+    tty: true
+    volumes:
+      - ./src:/src
+      - ./src/modules:/src/modules
+      - ./src/models:/src/models
+      - ./src/data:/src/data
+      - ./src/app:/src/app
+    ports:
+      - '8501:8501'
+    command: streamlit run app/app.py --server.address 0.0.0.0 --server.port 8501
