@@ -17,4 +17,7 @@ src/models/bayesian_lr/
 
 # Environment
 .env
+.venv/
+venv/
 *.log
+
