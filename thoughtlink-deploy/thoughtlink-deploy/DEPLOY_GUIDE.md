@@ -92,13 +92,13 @@ Sempre da Cloud Shell:
 
 ```bash
 # Crea il bucket
-gsutil mb -l europe-west1 gs://thoughtlink-bci-data
+gcloud storage buckets create gs://thoughtlink-bci-data --location=europe-west1
 
 # Upload del dataset (prima caricalo su Cloud Shell come al punto 3)
-gsutil cp kernelco_dataset.zip gs://thoughtlink-bci-data/
+gcloud storage cp kernelco_dataset.zip gs://thoughtlink-bci-data/
 
 # Rendi pubblico in lettura
-gsutil iam ch allUsers:objectViewer gs://thoughtlink-bci-data
+gcloud storage buckets add-iam-policy-binding gs://thoughtlink-bci-data --member=allUsers --role=roles/storage.objectViewer
 ```
 
 URL pubblico del dataset:
